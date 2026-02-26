@@ -1,0 +1,9 @@
+cat > emails.example.txt << 'EOF'
+# Example email list format
+# One email per line
+# Blank lines will be automatically removed
+
+example1@domain.com
+example2@company.org
+user@example.net
+EOF
